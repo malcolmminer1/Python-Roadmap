@@ -1,6 +1,6 @@
 # Python-Roadmap
 
-This repository will be dedicated to document my progress in learning python. I asked Claude, "If you were a person who wanted to land a software engineering or any tech related job at Anthropic, where would you start and what would you learn?". Claude made me a week by week roadmap that in reality, I will probably get done faster. Below is the week-by-week plan. I will push all snippets of code and take the required notes. 
+This repository will be dedicated to document my progress in learning the skills required for a software engineer. I asked Claude, "If you were a person who wanted to land a software engineering or any tech related job at Anthropic, where would you start and what would you learn?". Claude made me a week by week roadmap that in reality, I will probably get done faster. Below is the week-by-week plan. I will push all snippets of code and take the required notes. 
 
 # Phase 1: Foundations — 12-Week Study Plan
 
